@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A beginner-friendly interview preparation app with topic-wise questions, quizzes and progress tracking.">
+  <title>Interview Prep Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">IP</span> Interview Prep Hub</a>
+    <nav><a href="#learn">Learn</a><a href="#quiz">Quiz</a><a href="#saved">Saved</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR PLACEMENT PRACTICE SPACE</p>
+        <h1>Prepare with confidence.<br><span>One question at a time.</span></h1>
+        <p class="hero-copy">Revise core concepts, practise common interview questions and track your learning progress.</p>
+        <a class="primary-link" href="#learn">Start preparing <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="hero-card">
+        <div class="hero-card-top"><span>YOUR PROGRESS</span><span class="live-dot">●</span></div>
+        <strong id="hero-count">0</strong>
+        <p>questions marked as learned</p>
+        <div class="progress-track"><div id="hero-progress"></div></div>
+        <small id="hero-percent">0% completed</small>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="App statistics">
+      <article><strong id="total-count">0</strong><span>Practice questions</span></article>
+      <article><strong id="learned-count">0</strong><span>Learned</span></article>
+      <article><strong id="saved-count">0</strong><span>Saved questions</span></article>
+    </section>
+
+    <section id="learn" class="section">
+      <div class="section-heading">
+        <div><p class="eyebrow">STUDY LIBRARY</p><h2>Explore interview topics</h2></div>
+        <input id="search" type="search" placeholder="Search questions..." aria-label="Search questions">
+      </div>
+      <div class="filters" id="filters"></div>
+      <div id="question-list" class="question-grid"></div>
+    </section>
+
+    <section id="quiz" class="section quiz-section">
+      <div class="section-heading"><div><p class="eyebrow">QUICK PRACTICE</p><h2>Test your knowledge</h2></div></div>
+      <div class="quiz-card">
+        <div class="quiz-meta"><span id="quiz-number">QUESTION 1</span><span id="quiz-score">Score: 0</span></div>
+        <h3 id="quiz-question"></h3>
+        <div id="quiz-options" class="quiz-options"></div>
+        <p id="quiz-feedback" class="feedback" aria-live="polite"></p>
+        <button id="next-question" class="primary-button" disabled>Next question</button>
+      </div>
+    </section>
+
+    <section id="saved" class="section">
+      <div class="section-heading"><div><p class="eyebrow">YOUR SHORTLIST</p><h2>Saved questions</h2></div></div>
+      <div id="saved-list" class="question-grid"></div>
+    </section>
+  </main>
+
+  <footer><strong>Interview Prep Hub</strong><span>Built for consistent learning · Your progress is saved in this browser.</span></footer>
+  <script src="script.js"></script>
+</body>
+</html>
